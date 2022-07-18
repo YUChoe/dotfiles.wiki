@@ -1,24 +1,24 @@
 ## my prefer
 
 ### shell 
-> bash
-> fish 
+* bash
+* fish 
 
 ### Font 
 
 #### Fixed-Width
-> Cascadia Mono SemiLight 11pt
+* Cascadia Mono SemiLight 11pt
 
 #### Normal 
-> Noto Sans
-> Malgun Gothic
+* Noto Sans
+* Malgun Gothic
 
 ### Colour Scheme
-> Flat-UI
+* Flat-UI
 
 ### Essential Apps
-> Putty / Kitty
-> Firefox Browser
-> Git SCM - gitbash 
-
+* Putty / Kitty
+* Firefox Browser
+* Git SCM - gitbash 
+* python 3.9+
 
